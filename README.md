@@ -1,5 +1,7 @@
 # TinyGPT on a free Railway VM
 
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
+
 A 1.82M-parameter character-level GPT trained from scratch in 26 minutes
 on a free, no-signup Railway VM (`ssh railway.new`, 2 vCPU / 2 GB, no GPU).
 
@@ -51,3 +53,9 @@ checkpoints every 5 minutes, and writes `out/model.pt`, `out/log.jsonl`,
 
 Trained 2026-12-29 on a throwaway Railway free VM (Ubuntu 26.04, AMD EPYC,
 ~23% hypervisor CPU steal during training).
+
+## License
+
+[MITNC-1.1](LICENSE) (MIT + No Capture) — see
+[the-shop/mitnc](https://github.com/the-shop/mitnc). Source-available,
+not OSI Open Source.

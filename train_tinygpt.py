@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: LicenseRef-MITNC-1.1
+# Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE
 """Train a tiny character-level GPT on Tiny Shakespeare, wall-clock budgeted.
 
 Sized for a 2 vCPU / 2 GB CPU-only box: ~1.8M params, block 128, batch 32.
